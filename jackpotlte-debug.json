@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1795845031,
+    "version": "24.0",
+    "type": "UNOFFICIAL",
+    "files": [
+      {
+        "filename": "lineage-24.0-20261128-UNOFFICIAL-jackpotlte-owner-v39debug-signed.zip",
+        "sha256": "891314b493f2ea888fc2b7dd204574bc3e1d2836b0232a4b93de716a22f646a3",
+        "size": 1077457923,
+        "os_sdk_level": 37,
+        "ota_property_files": "metadata:69:347,metadata.pb:484:233",
+        "url": "https://github.com/monsiu/a530f-ota/releases/download/v39debug/lineage-24.0-20261128-UNOFFICIAL-jackpotlte-owner-v39debug-signed.zip"
+      }
+    ]
+  }
+]
