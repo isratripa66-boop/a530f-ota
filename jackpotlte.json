@@ -1,16 +1,16 @@
 [
   {
-    "datetime": 1795917335,
+    "datetime": 1795557364,
     "version": "24.0",
     "type": "UNOFFICIAL",
     "files": [
       {
-        "filename": "lineage-24.0-20261129-UNOFFICIAL-jackpotlte-owner-v40release-signed.zip",
-        "sha256": "68210e28e7bee59d568a3df1459b97743a3b92cbd9ac34ccbfa694620f169363",
-        "size": 1069211550,
+        "filename": "lineage-24.0-20261124-UNOFFICIAL-jackpotlte-owner-v38release-signed.zip",
+        "sha256": "e6d2a6df76461374b4071f8c0ce57189f12ed2fd07a5f65854fd5f594055813c",
+        "size": 1068853313,
         "os_sdk_level": 37,
         "ota_property_files": "metadata:69:342,metadata.pb:479:228",
-        "url": "https://github.com/monsiu/a530f-ota/releases/download/v40release/lineage-24.0-20261129-UNOFFICIAL-jackpotlte-owner-v40release-signed.zip"
+        "url": "https://github.com/monsiu/a530f-ota/releases/download/v38release/lineage-24.0-20261124-UNOFFICIAL-jackpotlte-owner-v38release-signed.zip"
       }
     ]
   }
